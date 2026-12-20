@@ -1,5 +1,5 @@
 ---
-applyTo: "src/api/**/*.ts"
+applyTo: "**/*.html"
 excludeAgent: "coding-agent" # Optional: restricts this file to code review only
 ---
 
